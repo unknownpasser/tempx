@@ -80,7 +80,7 @@ cat>/usr/local/etc/xray/config.json<<EOF
   }
 }
 EOF
-systemctl start xray
+systemctl restart xray
 
 echo "password=${password}"
 echo "uuid=${uuid}"
